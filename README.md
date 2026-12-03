@@ -120,34 +120,25 @@ A curated list of the best open-source automated bot protection software, proof-
 
 
 
+## Sector Overview & Market Dynamics
+
+The dedicated **Bot Management & Bot Security** market is estimated at roughly **$1.2 billion to $2.2 billion** globally (growing at ~18%–20% CAGR), driven by the surge in automated scraping, credential stuffing, and malicious AI-agent traffic. The sector is **moderately fragmented**: a concentrated core of major cloud/CDN and enterprise security vendors (such as Cloudflare, Akamai, Imperva/Thales, HUMAN Security, and DataDome) commands significant market share, while a vibrant layer of specialized startups competes on niche vectors like API security, cryptographic proof-of-work, and mobile/agentic bot defense.
+
 ## SaaS / Hosted Platforms
 
-
-
-* [Cloudflare Bot Management & Robot Protection](https://cloudflare.com) - Global edge bot mitigation platform combining machine learning, behavioral analysis, TLS fingerprinting, AI Labyrinth traps, and Turnstile invisible challenges to block automated abuse.
-
-* [DataDome](https://datadome.co) - Real-time AI-powered bot and online fraud protection platform safeguarding mobile apps, websites, and APIs against scraping, credential stuffing, scalping, and DDoS.
-
-* [HUMAN Security (formerly PerimeterX & White Ops)](https://humansecurity.com) - Enterprise cyber defense platform protecting organizations from sophisticated bot attacks, account takeover (ATO), scraping, and digital ad fraud.
-
-* [Arkose Labs](https://arkoselabs.com) - Bot management and account security platform combining continuous behavioral telemetry with interactive enforcement challenges to bankrupt automated attacks.
-
-* [Kasada](https://kasada.io) - Modern anti-bot and scraper defense platform using client-side cryptographic proof-of-work and dynamic obfuscation with zero CAPTCHAs.
-
-* [Imperva Advanced Bot Protection (Thales)](https://imperva.com) - Cloud WAAP and automated bot mitigation solution defending web, mobile, and API channels against account takeover, scraping, and business-logic abuse.
-
-* [Akamai Bot Manager](https://akamai.com) - Enterprise edge bot management solution identifying and mitigating sophisticated credential-stuffing, scraping, and inventory-hoarding bots at global scale.
-
-* [Radware Bot Manager](https://radware.com) - AI-driven bot management platform leveraging intent-based deep behavioral analysis to distinguish human users from automated threats.
-
-* [Netacea](https://netacea.com) - Agentless server-side bot detection and mitigation platform utilizing Intent Analytics™ machine learning to stop credential stuffing, scraping, and carding.
-
-* [F5 Distributed Cloud Bot Defense](https://f5.com) - Enterprise multi-cloud bot mitigation service analyzing telemetry across networks to block automated fraud and account takeover attacks.
-
-* [AWS WAF Bot Control](https://amazon.com) - Managed AWS edge rule group providing visibility and control over common and targeted bots, headless browsers, and scrapers.
-
-* [Fastly Bot Management](https://fastly.com) - Edge cloud security solution combining client-side and server-side signal analysis to detect and block automated abuse in real time.
-
-* [Cloudflare Turnstile](https://cloudflare.com) - Smart, privacy-preserving, frustration-free CAPTCHA replacement verifying real human visitors without visual puzzles.
-
-* [hCaptcha Enterprise](https://hcaptcha.com) - Privacy-focused anti-bot and human verification platform protecting login, signup, and checkout flows against automated abuse.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [AWS WAF Bot Control](https://amazon.com) | Managed AWS edge rule group providing visibility and control over common and targeted bots, headless browsers, and scrapers. | **$10.00/mo** per Web ACL + $10.00/M requests (Targeted); $0.60/M base WAF | **Free forever:** First **10M requests/mo** (Common) and **1M requests/mo** (Targeted) | **~$2T+** Market Cap (Amazon) |
+| [Cloudflare Bot Management & Robot Protection](https://cloudflare.com) | Global edge bot mitigation platform combining machine learning, behavioral analysis, TLS fingerprinting, AI Labyrinth traps, and Turnstile invisible challenges to block automated abuse. | **Custom Enterprise** (typically **$2,000+/mo** annual contract) | **No free trial** for full Bot Management; **Free forever** basic Bot Fight Mode on Free/Pro plans | **~$100B–$119B** Market Cap ($2.5B+ TTM rev) |
+| [Cloudflare Turnstile](https://cloudflare.com) | Smart, privacy-preserving, frustration-free CAPTCHA replacement verifying real human visitors without visual puzzles. | **$0** (Enterprise custom for off-label/SLA) | **Free forever:** **Unlimited** verifications, up to **20 widgets**, 7-day analytics | **~$100B–$119B** Market Cap ($2.5B+ TTM rev) |
+| [Imperva Advanced Bot Protection (Thales)](https://imperva.com) | Cloud WAAP and automated bot mitigation solution defending web, mobile, and API channels against account takeover, scraping, and business-logic abuse. | **~$59+/mo** (bundled entry tiers; Enterprise custom quote) | **30-day free trial** on Cloud Application Security platform | **~$52B–$54B** Market Cap (~$25B–$26B rev, Thales) |
+| [F5 Distributed Cloud Bot Defense](https://f5.com) | Enterprise multi-cloud bot mitigation service analyzing telemetry across networks to block automated fraud and account takeover attacks. | **~$5,000/mo** (baseline enterprise deployments) | **Free enterprise trial** (time-limited PoC via F5 sales) | **~$18B–$24B** Market Cap ($3.42B FY26 rev) |
+| [Akamai Bot Manager](https://akamai.com) | Enterprise edge bot management solution identifying and mitigating sophisticated credential-stuffing, scraping, and inventory-hoarding bots at global scale. | **Custom Enterprise** (typically **$2,000+/mo** based on traffic) | **PoC / Guided trial** only (no self-serve free tier) | **~$13.5B–$14.6B** Market Cap ($4.39B TTM rev) |
+| [Fastly Bot Management](https://fastly.com) | Edge cloud security solution combining client-side and server-side signal analysis to detect and block automated abuse in real time. | **$50/mo** minimum (Fastly delivery prerequisite) + custom add-on | **No free tier** for Bot Management (basic CDN testing includes 100 GB) | **~$2.5B–$2.86B** Market Cap ($719M TTM rev) |
+| [Radware Bot Manager](https://radware.com) | AI-driven bot management platform leveraging intent-based deep behavioral analysis to distinguish human users from automated threats. | **~$740/mo** (basic tiers; scales with traffic) | **30-day free trial** (PoC or via AWS Marketplace) | **~$1.5B–$1.6B** Market Cap ($326M TTM rev) |
+| [HUMAN Security (formerly PerimeterX & White Ops)](https://humansecurity.com) | Enterprise cyber defense platform protecting organizations from sophisticated bot attacks, account takeover (ATO), scraping, and digital ad fraud. | **~$7,800/mo** (~$100,000+/yr estimated enterprise contract) | **PoC / Demo** only (no self-serve free trial) | **~$1.5B** Valuation ($100M+ ARR) |
+| [DataDome](https://datadome.co) | Real-time AI-powered bot and online fraud protection platform safeguarding mobile apps, websites, and APIs against scraping, credential stuffing, scalping, and DDoS. | **$3,830/mo** (Essentials plan) | **30-day free trial** (Detection mode; active blocking requires paid plan) | **~$70M+** Est. Revenue ($82M+ Funding) |
+| [Arkose Labs](https://arkoselabs.com) | Bot management and account security platform combining continuous behavioral telemetry with interactive enforcement challenges to bankrupt automated attacks. | **Custom Enterprise** (annual license + volume-based) | **PoC / Demo** only (no self-serve free trial) | **~$46.9M** Est. ARR ($107M Funding) |
+| [Kasada](https://kasada.io) | Modern anti-bot and scraper defense platform using client-side cryptographic proof-of-work and dynamic obfuscation with zero CAPTCHAs. | **~$3,000+/mo** ($20k–$200k+/yr estimated annual contract) | **PoC / Demo** only (no self-serve free trial) | **$60M+** Total Funding (Private) |
+| [hCaptcha Enterprise](https://hcaptcha.com) | Privacy-focused anti-bot and human verification platform protecting login, signup, and checkout flows against automated abuse. | **$99/mo** (Pro, billed annually; Enterprise custom) | **Free forever:** **10,000 requests/mo** (Basic tier) | **~$8M–$10M+** Est. Revenue (Intuition Machines) |
+| [Netacea](https://netacea.com) | Agentless server-side bot detection and mitigation platform utilizing Intent Analytics™ machine learning to stop credential stuffing, scraping, and carding. | **~$30,000/yr** (~$2,500/mo core enterprise tier) | **PoC / Guided evaluation** only (no self-serve free trial) | **~$3.8M–$7.2M** Est. ARR ($12.2M–$30M Funding) |
